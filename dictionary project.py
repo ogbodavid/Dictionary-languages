@@ -63,7 +63,8 @@ while not dictionary=='q':
             }
             if word in igbo_dictionary:
                 print(word,'in igbo is:',igbo_dictionary[word])
-
+            else:
+               print (f'{word} is not in the dictionary')
 
         elif dictionary == '3':
             word = input('enter a word to translate into yoruba: ')
@@ -92,8 +93,6 @@ while not dictionary=='q':
             }
             if word in yoruba_dictionary:
                 print(word,'in yoruba is:',yoruba_dictionary[word])
-            elif word in yoruba_dictionary:
-                print(yoruba_dictionary[word],'in yoruba is:',word)
             else:
                 print(f'{word} is not in the dictionary')
 
