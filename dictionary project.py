@@ -1,0 +1,132 @@
+
+languages=['1.Hausa', '2.Igbo', '3.Idoma', '4.Yoruba']
+for language in languages:
+    print (language)
+dictionary=input('select language(1-4, q to quit): ')
+
+while not dictionary=='q':
+
+
+        if dictionary=='1':
+            word=input('enter a word to translate into hausa: ')
+            hausa_dictionary={
+                    'water':'ruwa',
+                    'food':'abinci',
+                    'house':'gida',
+                    'mother':'uwa',
+                    'father':'uba',
+                    'child':'yaro',
+                    'sun':'rana',
+                    'night':'dare',
+                    'fire':'wuta',
+                    'dog':'kare',
+                    'cat':'kyanwa',
+                    'book':'liffat',
+                    'school':'makaranta',
+                    'love':'soyayya',
+                    'friend':'aboki',
+                    'person':'mutum',
+                    'money':'kudi',
+                    'road':'hanya',
+                    'market':'kasuwa',
+                    'GOD':'ALLAH'
+                }
+            if word in hausa_dictionary:
+                print(word,'in hausa is:',hausa_dictionary[word])
+            else:
+               print (f'{word} is not in the dictionary')
+
+        elif dictionary == '2':
+            word = input('enter a word to translate into igbo: ')
+
+            igbo_dictionary={
+                'water':'Mmiri',
+                'food':'Nri',
+                'house':'Ulo',
+                'mother':'Nne',
+                'father':'Nna',
+                'child':'Nwa',
+                'sun':'Anyawu',
+                'night':'Abali',
+                'fire':'Oku',
+                'dog':'Nkita',
+                'cat':'Nwamba',
+                'book':'Akwukwo',
+                'school':'Ulo Akwukwo',
+                'love':'Ihunanya',
+                'friend':'Enyi',
+                'person':'Mmadu',
+                'money':'Ego',
+                'road':'Uzo',
+                'market':'Ahia',
+                'GOD':'Chukwu / Chineke',
+            }
+            if word in igbo_dictionary:
+                print(word,'in igbo is:',igbo_dictionary[word])
+
+
+        elif dictionary == '3':
+            word = input('enter a word to translate into yoruba: ')
+            yoruba_dictionary={
+                'water':'Omi',
+                'food':'Ounje',
+                'house':'Ile',
+                'mother':'Iya',
+                'father':'Baba',
+                'child':'omo',
+                'sun':'Oorun',
+                'night':'Oru',
+                'fire':'Ina',
+                'dog':'Aja',
+                'cat':'Ologbo',
+                'book':'Iwe',
+                'school':'Ile-eko',
+                'love':'Ife',
+                'friend':'Ore',
+                'person':'Eniyan',
+                'money':'Owo',
+                'road':'Ona',
+                'market':'Oja',
+                'GOD':'Alaafia',
+
+            }
+            if word in yoruba_dictionary:
+                print(word,'in yoruba is:',yoruba_dictionary[word])
+            elif word in yoruba_dictionary:
+                print(yoruba_dictionary[word],'in yoruba is:',word)
+            else:
+                print(f'{word} is not in the dictionary')
+
+
+        elif dictionary == '4':
+            final_dictionary={
+                'water': '',
+                'food': '',
+                'house': '',
+                'mother': '',
+                'father': '',
+                'child': '',
+                'sun': '',
+                'night': '',
+                'fire': '',
+                'dog': '',
+                'cat': '',
+                'book': '',
+                'school': '',
+                'love': '',
+                'friend': '',
+                'person': '',
+                'money': '',
+                'road': '',
+                'market': '',
+                'GOD': '',
+            }
+
+        retry=input('retry?(y/n): ')
+        if retry == 'y':
+            dictionary = input('select language(1-4, q to quit): ')
+
+        elif retry == 'n':
+            break
+
+
