@@ -99,6 +99,7 @@ while not dictionary=='q':
 
 
         elif dictionary == '4':
+            word = input('enter a word to translate into Tiv: ')
             Tiv_dictionary={
                 'water': '',
                 'food': '',
