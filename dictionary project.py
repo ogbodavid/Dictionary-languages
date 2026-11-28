@@ -1,5 +1,5 @@
 
-languages=['1.Hausa', '2.Igbo', '3.Idoma', '4.Yoruba']
+languages=['1.Hausa', '2.Igbo', '3.Yoruba', '4.Tiv', '5.' ]
 for language in languages:
     print (language)
 dictionary=input('select language(1-4, q to quit): ')
@@ -40,26 +40,26 @@ while not dictionary=='q':
             word = input('enter a word to translate into igbo: ')
 
             igbo_dictionary={
-                'water':'Mmiri',
-                'food':'Nri',
-                'house':'Ulo',
-                'mother':'Nne',
-                'father':'Nna',
-                'child':'Nwa',
-                'sun':'Anyawu',
-                'night':'Abali',
-                'fire':'Oku',
-                'dog':'Nkita',
-                'cat':'Nwamba',
-                'book':'Akwukwo',
-                'school':'Ulo Akwukwo',
-                'love':'Ihunanya',
-                'friend':'Enyi',
-                'person':'Mmadu',
-                'money':'Ego',
-                'road':'Uzo',
-                'market':'Ahia',
-                'GOD':'Chukwu / Chineke',
+                'water':'',
+                'food':'',
+                'house':'',
+                'mother':'',
+                'father':'',
+                'child':'',
+                'sun':'',
+                'night':'',
+                'fire':'',
+                'dog':'',
+                'cat':'',
+                'book':'',
+                'school':'',
+                'love':''
+                'friend':'',
+                'person':'',
+                'money':'',
+                'road':'',
+                'market':'',
+                'GOD':'',
             }
             if word in igbo_dictionary:
                 print(word,'in igbo is:',igbo_dictionary[word])
@@ -68,26 +68,26 @@ while not dictionary=='q':
         elif dictionary == '3':
             word = input('enter a word to translate into yoruba: ')
             yoruba_dictionary={
-                'water':'Omi',
-                'food':'Ounje',
-                'house':'Ile',
-                'mother':'Iya',
-                'father':'Baba',
-                'child':'omo',
-                'sun':'Oorun',
-                'night':'Oru',
-                'fire':'Ina',
-                'dog':'Aja',
-                'cat':'Ologbo',
-                'book':'Iwe',
-                'school':'Ile-eko',
-                'love':'Ife',
-                'friend':'Ore',
-                'person':'Eniyan',
-                'money':'Owo',
-                'road':'Ona',
-                'market':'Oja',
-                'GOD':'Alaafia',
+                'water':'',
+                'food':'',
+                'house':'',
+                'mother':'',
+                'father':'',
+                'child':'',
+                'sun':'',
+                'night':'',
+                'fire':'',
+                'dog':'',
+                'cat':'',
+                'book':'',
+                'school':'',
+                'love':'',
+                'friend':'',
+                'person':'',
+                'money':'',
+                'road':'',
+                'market':'',
+                'GOD':'',
 
             }
             if word in yoruba_dictionary:
@@ -99,7 +99,7 @@ while not dictionary=='q':
 
 
         elif dictionary == '4':
-            final_dictionary={
+            Tiv_dictionary={
                 'water': '',
                 'food': '',
                 'house': '',
@@ -121,12 +121,23 @@ while not dictionary=='q':
                 'market': '',
                 'GOD': '',
             }
+            if word in Tiv_dictionary:
+                print(word,'in Tiv is:',yoruba_dictionary[word])
+            elif word in Tiv_dictionary:
+                print(Tiv_dictionary[word],'in Tiv is:',word)
+            else:
+                print(f'{word} is not in the dictionary')
 
+    
+          5th_dictionary:
+
+    
         retry=input('retry?(y/n): ')
         if retry == 'y':
             dictionary = input('select language(1-4, q to quit): ')
 
         elif retry == 'n':
+            print('---THANK YOU FOR USING THE DICTIONARY---')
             break
 
 
