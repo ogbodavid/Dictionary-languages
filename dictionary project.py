@@ -124,13 +124,23 @@ while not dictionary=='q':
             }
             if word in Tiv_dictionary:
                 print(word,'in Tiv is:',yoruba_dictionary[word])
-            elif word in Tiv_dictionary:
-                print(Tiv_dictionary[word],'in Tiv is:',word)
+            
             else:
                 print(f'{word} is not in the dictionary')
 
+
+    elif dictionary =='5'
+         word=input ('enter a word to translate into: ')
+         final_dictionary ={
+
+             
+         }
     
-          5th_dictionary:
+          if word in final_dictionary:
+              print (word, 'in final is:', final dictionary[word])
+          else :
+              print(f'{word} is not in dictionary')                
+
 
     
         retry=input('retry?(y/n): ')
