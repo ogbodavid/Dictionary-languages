@@ -131,30 +131,31 @@ while not dictionary=='q':
         elif dictionary =='5':
             word=input ('enter a word to translate into Nupe: ')
             Nupe_dictionary ={
+                'water': 'nuwan',
+                'food': 'eyangici',
+                'house': 'emi',
+                'mother': 'nna',
+                'father': 'nda',
+                'child': 'dzakan',
+                'sun': 'yigidi',
+                'night': 'yeshi',
+                'fire': 'ena',
+                'dog': 'eshigi',
+                'cat': 'dangi',
+                'book': 'takada',
+                'school': 'makanta',
+                'love': 'cincin',
+                'friend': 'eya',
+                'person': 'eza',
+                'money': 'ewo',
+                'road': 'yeko',
+                'market': 'dzuko',
+                'GOD': 'soko'
 
 
             }
             if word in Nupe_dictionary:
-        'water': 'nuwan',
-'food': 'eyangici',
-'house': 'emi',
-'mother': 'nna',
-'father': 'nda',
-'child': 'dzakan',
-'sun': 'yigidi',
-'night': 'yeshi',
-'fire': 'ena',
-'dog': 'eshigi',
-'cat': 'dangi',
-'book': 'takada',
-'school': 'makanta',
-'love': 'cincin',
-'friend': 'eya',
-'person': 'eza',
-'money': 'ewo',
-'road': 'yeko',
-'market': 'dzuko',
-'GOD': 'soko'
+  
                 print (word, 'in Nupe is:', Nupe_dictionary[word])
             else:
                 print(f'{word} is not in dictionary')
