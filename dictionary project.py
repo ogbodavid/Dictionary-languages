@@ -1,5 +1,5 @@
 
-languages=['1.Hausa', '2.Igbo', '3.Yoruba', '4.Tiv', '5.' ]
+languages=['1.Hausa', '2.Igbo', '3.Yoruba', '4.Tiv', '5.Nupe' ]
 for language in languages:
     print (language)
 dictionary=input('select language(1-4, q to quit): ')
@@ -122,21 +122,21 @@ while not dictionary=='q':
                 'GOD': '',
             }
             if word in Tiv_dictionary:
-                print(word,'in Tiv is:',yoruba_dictionary[word])
+                print(word,'in Tiv is:',Tiv_dictionary[word])
             
             else:
                 print(f'{word} is not in the dictionary')
 
 
     elif dictionary =='5'
-         word=input ('enter a word to translate into: ')
-         final_dictionary ={
+         word=input ('enter a word to translate into Nupe: ')
+         Nupe_dictionary ={
 
              
          }
     
-          if word in final_dictionary:
-              print (word, 'in final is:', final dictionary[word])
+          if word in Nupe_dictionary:
+              print (word, 'in Nupe is:', Nupe_dictionary[word])
           else :
               print(f'{word} is not in dictionary')                
 
