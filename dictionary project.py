@@ -100,26 +100,26 @@ while not dictionary=='q':
         elif dictionary == '4':
             word = input('enter a word to translate into Tiv: ')
             Tiv_dictionary={
-                'water': '',
-                'food': '',
-                'house': '',
-                'mother': '',
-                'father': '',
-                'child': '',
-                'sun': '',
-                'night': '',
-                'fire': '',
-                'dog': '',
-                'cat': '',
-                'book': '',
-                'school': '',
-                'love': '',
-                'friend': '',
-                'person': '',
-                'money': '',
-                'road': '',
-                'market': '',
-                'GOD': '',
+                'water': 'mngerem',
+                'food': 'kwaghyan',
+                'house': 'ya',
+                'mother': 'ngô',
+                'father': 'ter',
+                'child': 'wanye',
+                'sun': 'iyange',
+                'night': 'tugh',
+                'fire': 'usu',
+                'dog': 'iywa',
+                'cat': 'kpatema',
+                'book': 'rwamabera',
+                'school': 'makeranta',
+                'love': 'dooshima',
+                'friend': 'ikyar',
+                'person': 'or',
+                'money': 'inyaregh',
+                'road': 'gher',
+                'market': 'mse',
+                'GOD': 'Aondo',
             }
             if word in Tiv_dictionary:
                 print(word,'in Tiv is:',Tiv_dictionary[word])
@@ -128,17 +128,16 @@ while not dictionary=='q':
                 print(f'{word} is not in the dictionary')
 
 
-    elif dictionary =='5'
-         word=input ('enter a word to translate into Nupe: ')
-         Nupe_dictionary ={
+        elif dictionary =='5':
+            word=input ('enter a word to translate into Nupe: ')
+            Nupe_dictionary ={
 
-             
-         }
-    
-          if word in Nupe_dictionary:
-              print (word, 'in Nupe is:', Nupe_dictionary[word])
-          else :
-              print(f'{word} is not in dictionary')                
+
+            }
+            if word in Nupe_dictionary:
+                print (word, 'in Nupe is:', Nupe_dictionary[word])
+            else:
+                print(f'{word} is not in dictionary')
 
 
     
