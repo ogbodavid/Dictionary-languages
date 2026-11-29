@@ -2,7 +2,7 @@
 languages=['1.Hausa', '2.Igbo', '3.Yoruba', '4.Tiv', '5.Nupe' ]
 for language in languages:
     print (language)
-dictionary=input('select language(1-4, q to quit): ')
+dictionary=input('select language(1-5, q to quit): ')
 
 while not dictionary=='q':
 
@@ -143,7 +143,7 @@ while not dictionary=='q':
     
         retry=input('retry?(y/n): ')
         if retry == 'y':
-            dictionary = input('select language(1-4, q to quit): ')
+            dictionary = input('select language(1-5, q to quit): ')
 
         elif retry == 'n':
             print('---THANK YOU FOR USING THE DICTIONARY---')
