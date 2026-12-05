@@ -11,6 +11,7 @@ github ID: ogbodavid
 
 BHU/26/04/05/0084
 Gabriel Yakubu Victory 
+github ID:victorygalant2010-arch
 ![Add text] (https://github.com/ogbodavid/Dictionary-languages/blob/c5e6bcadbe0e3f69dfbe53eb3f90f471f1cec65d/Screenshot_20261205-093556~2.jpg) 
 
 BHU/26/04/05/0127
