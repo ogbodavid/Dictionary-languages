@@ -16,6 +16,11 @@ github ID:victorygalant2010-arch
 
 BHU/26/04/05/0127
 Elvis Tobenna Onyike
+github ID: [@turquoisemoth](https://github.com/turquoisemoth)
+
+![Dictionary screenshot 1](Screenshot%202026-12-05%20164313.png)
+![Dictionary screenshot 2](Screenshot%202026-12-05%20164337.png)
+
 
 BHU/26/04/05/0129
 Asor Prince-will Ikechukwu
